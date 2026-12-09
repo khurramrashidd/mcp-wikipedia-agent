@@ -1,4 +1,4 @@
-# 🤖 MCP Wikipedia Agent 2.0 (Flask & ADK-Ready)
+# 🤖 MCP Wikipedia Agent 2.0 (Flask & ADK-Ready) *Part of hackathon Project*
 
 ##  Overview
 
