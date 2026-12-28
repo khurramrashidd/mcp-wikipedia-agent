@@ -94,7 +94,7 @@ python app.py
 Open your browser and navigate to: `http://127.0.0.1:10000/`
 ---
 👨‍💻 Author
-Khurram Rashid
+Khurram Rashid, UG Students 
 ---
 📜 License
 This project was built for educational and hackathon purposes.
